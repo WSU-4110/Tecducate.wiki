@@ -1,5 +1,3 @@
-#  Sprint 1 Meeting Details
-
 ## Sprint Goal
 Ensure users are able to register for our website to gain access to their profile and participate in quizzes.
 
