@@ -2,33 +2,33 @@
 
 ## What did you do yesterday?
 
-### Geovanni
+Geovanni
 > Created base template for quiz page
 
-### Susmita
+Susmita
 > Created base for sign in sheet
 
-### Abdullahi
+Abdullahi
 > Created a base project to refresh sql knowledge
 
 ## What will you do today?
 
-### Geovanni
+Geovanni
 > Design a standard template for all quizzes taken on website
 
-### Susmita
+Susmita
 > Work on homepage, style sheet,
 
-### Abdullahi
+Abdullahi
 > Created a sql database and sample table to see data requirements
 
 ## Are there any issues that you are facing?
 
-### Geovanni
+Geovanni
 > No issues so far.
 
-### Susmita
+Susmita
 > No issues so far.
 
-### Abdullahi
+Abdullahi
 > Unable to visualize complete blueprint for database without solid website
