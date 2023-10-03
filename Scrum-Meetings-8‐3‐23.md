@@ -6,13 +6,13 @@ Geovanni
 > Integrated a complete quiz demo page
 
 Susmita
-> Created base for sign in sheet.
+> Created template for sign up page.
 
 Abdullahi
 > Created database and relevant tables in muSQL.
 
-Mohammad
-> I created the profile page outline.
+Maria
+> 
 
 ## What will you do today?
 
@@ -20,12 +20,12 @@ Geovanni
 > Create a .jsp file to connect to database
 
 Susmita
-> Work on homepage, style sheet.
+> Finish signup page template and style sheet
 
 Abdullahi
 > Add data constraints to ensure only acceptable data is entered.
 
-Mohammad
+Maria
 > Begin on coding the framework for the profile page.
 
 ## Are there any issues that you are facing?
@@ -39,5 +39,5 @@ Susmita
 Abdullahi
 > No issues so fat.
 
-Mohammad
+Maria
 > No issues so far.
