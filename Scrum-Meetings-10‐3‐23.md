@@ -12,7 +12,10 @@ Abdullahi
 > Created database and relevant tables in muSQL.
 
 Maria
-> 
+> Connected with repository
+
+Mohammad
+> Created profile page structure
 
 ## What will you do today?
 
@@ -26,7 +29,10 @@ Abdullahi
 > Add data constraints to ensure only acceptable data is entered.
 
 Maria
-> Begin on coding the framework for the profile page.
+> Begin creating lessons page structure.
+
+Mohammad
+> Complete profile page.
 
 ## Are there any issues that you are facing?
 
@@ -40,4 +46,7 @@ Abdullahi
 > No issues so fat.
 
 Maria
+> No issues so far.
+
+Mohammad
 > No issues so far.
