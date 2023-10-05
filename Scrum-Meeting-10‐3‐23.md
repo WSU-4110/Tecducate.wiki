@@ -43,7 +43,7 @@ Susmita
 > No issues so far.
 
 Abdullahi
-> No issues so fat.
+> No issues so far.
 
 Maria
 > No issues so far.
