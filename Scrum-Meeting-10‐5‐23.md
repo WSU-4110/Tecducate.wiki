@@ -8,9 +8,6 @@ Geovanni
 Susmita
 > Completed sign up page and begun working on the style sheet
 
-Abdullahi
-> Created database and relevant tables in muSQL.
-
 Maria
 > Begun working on the lessons page and layout.
 
@@ -25,9 +22,6 @@ Geovanni
 Susmita
 > Continue working on the style sheet for sign up
 
-Abdullahi
-> Add data constraints to ensure only acceptable data is entered.
-
 Maria
 > Begin adding more assets to the page and modifying style sheet.
 
@@ -41,9 +35,6 @@ Geovanni
 
 Susmita
 > No issues so far.
-
-Abdullahi
-> No issues so fat.
 
 Maria
 > No issues so far.
