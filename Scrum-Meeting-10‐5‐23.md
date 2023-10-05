@@ -3,36 +3,36 @@
 ## What did you do yesterday?
 
 Geovanni
-> Integrated a complete quiz demo page
+> Unable to work on project
 
 Susmita
-> Created template for sign up page.
+> Completed sign up page and begun working on the style sheet
 
 Abdullahi
 > Created database and relevant tables in muSQL.
 
 Maria
-> Connected with repository
+> Begun working on the lessons page and layout.
 
 Mohammad
-> Created profile page structure
+> Created style sheet for the profile page
 
 ## What will you do today?
 
 Geovanni
-> Create a .jsp file to connect to database
+> Create a .jsp file to connect to database.
 
 Susmita
-> Finish signup page template and style sheet
+> Continue working on the style sheet for sign up
 
 Abdullahi
 > Add data constraints to ensure only acceptable data is entered.
 
 Maria
-> Begin creating lessons page structure.
+> Begin adding more assets to the page and modifying style sheet.
 
 Mohammad
-> Complete profile page.
+> Finalize profile page style sheet.
 
 ## Are there any issues that you are facing?
 
