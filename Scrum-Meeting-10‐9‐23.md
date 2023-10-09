@@ -6,13 +6,10 @@ Geovanni
 > Unable to work on project
 
 Susmita
-> Completed sign up page and begun working on the style sheet
+> Completed sign up page, home page, and style sheets.
 
-Maria
-> Begun working on the lessons page and layout.
-
-Mohammad
-> Created style sheet for the profile page
+Abdullahi
+> Created sample database.
 
 ## What will you do today?
 
@@ -20,13 +17,10 @@ Geovanni
 > Create a .jsp file to connect to database.
 
 Susmita
-> Continue working on the style sheet for sign up
+> Finish minor design implementations.
 
-Maria
-> Begin adding more assets to the page and modifying style sheet.
-
-Mohammad
-> Finalize profile page style sheet.
+Abdullahi
+> Connect a sample to show connectivity with database.
 
 ## Are there any issues that you are facing?
 
@@ -36,8 +30,5 @@ Geovanni
 Susmita
 > No issues so far.
 
-Maria
-> No issues so far.
-
-Mohammad
+Abdullahi
 > No issues so far.
