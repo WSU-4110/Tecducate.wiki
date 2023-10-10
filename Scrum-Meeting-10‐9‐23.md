@@ -14,6 +14,9 @@ Abdullahi
 Mohammad
 > Created style sheets for profile page.
 
+Maria 
+> Unable to work on project 
+
 ## What will you do today?
 
 Geovanni
@@ -28,6 +31,9 @@ Abdullahi
 Mohammad
 > Continue adding to style sheet.
 
+Maria 
+> Work on style sheet. 
+
 ## Are there any issues that you are facing?
 
 Geovanni
@@ -41,3 +47,6 @@ Abdullahi
 
 Mohammad
 > No issues so far.
+
+Maria 
+> Having issues with my style sheet. I have it linked in my lessons.html but it's not actually styling. 
