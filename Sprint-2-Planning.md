@@ -1,5 +1,5 @@
 ## Sprint Goal
-Ensure users are able to register for our website to gain access to their profile and participate in quizzes.
+Connect with database to store user information and register users.
 
 ## User Stories
 1. "As an elderly new user, I want to be able to sign up to access website features."
