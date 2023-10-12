@@ -1,0 +1,1 @@
+# [Home Page](https://github.com/WSU-4110/Tecducate/wiki)
