@@ -1,1 +1,14 @@
 # [Home Page](https://github.com/WSU-4110/Tecducate/wiki)
+
+# Sprint 1
+[Sprint 1 Planning](https://github.com/WSU-4110/Tecducate/wiki/Sprint-Planning-9%E2%80%9022%E2%80%902023)
+
+[Scrum Meeting 1](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-9%E2%80%9028%E2%80%9023)
+
+[Scrum Meeting 2](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-10%E2%80%903%E2%80%9023)
+
+[Scrum Meeting 3](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-10%E2%80%905%E2%80%9023)
+
+[Scrum Meeting 4](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-10%E2%80%909%E2%80%9023)
+
+[Sprint 1 Review](https://github.com/WSU-4110/Tecducate/wiki/Sprint-Review-10%E2%80%9012%E2%80%9023)
