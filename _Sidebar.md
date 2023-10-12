@@ -15,4 +15,4 @@
 
 # Sprint 2
 
-### [Sprint 2 Planning]()
+### [Sprint 2 Planning](https://github.com/WSU-4110/Tecducate/wiki/Sprint-2-Planning)
