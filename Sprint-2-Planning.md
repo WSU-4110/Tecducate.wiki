@@ -22,9 +22,9 @@ Connect with database to store user information and register users.
 
 ## Tasks
 * Geovanni Tinoco 
-> fr5. Quiz Pages - Design and program a quiz page.
+> NFR 5. Proficiency Scoring System - .
 
-> fr4. Show Quiz Score - Display output of quiz results to user.
+> .
 
 * Mohammad
 > FR3. View User Profile - Design and program the profile page.
