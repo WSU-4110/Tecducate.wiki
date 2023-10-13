@@ -31,10 +31,13 @@ Connect with database to store user information and register users.
 
 > FR10. Leaderboard - Design the leaderboard on the profile page.
 
+*UPDATED
 * Susmita
-> FR1. Create User Profile - Create the signup page to prompt users to register for website.
+> FR6. Update User Profile- Create the Update profile page to prompt users to update their email address, phone number, and lesson plan.
 
-> FR9. Home Page - Create main home page to describe website.
+> FR7. Home Page - Provide visual and written feedback to the users when they insert incorrect email addresses, phone numbers, or passwords.
+
+> FR 18. Log In page- Create the Log-in page to prompt users to Log into their accounts. 
 
 * Maria 
 > FR17. Create Lesson Page - Create lesson page to list available list.
