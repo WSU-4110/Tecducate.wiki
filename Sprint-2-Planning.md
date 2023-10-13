@@ -27,9 +27,7 @@ Connect with database to store user information and register users.
 > .
 
 * Mohammad
-> FR3. View User Profile - Design and program the profile page.
-
-> FR10. Leaderboard - Design the leaderboard on the profile page.
+>  .
 
 *UPDATED
 * Susmita
@@ -40,8 +38,6 @@ Connect with database to store user information and register users.
 > FR 18. Log In page- Create the Log-in page to prompt users to Log into their accounts. 
 
 * Maria 
-> FR17. Create Lesson Page - Create lesson page to list available list.
+> .
 * Abdullahi 
-> FR12. Database Platform - Establish primary database.
-
-> NFR 1. Save User Data - Ensure database can save user data from site.
+> .
