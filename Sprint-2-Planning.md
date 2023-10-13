@@ -27,7 +27,9 @@ Connect with database to store user information and register users.
 > .
 
 * Mohammad
->  .
+> Settings Page -.
+
+> Upload Information from Database to Profile Page - .
 
 *UPDATED
 * Susmita
