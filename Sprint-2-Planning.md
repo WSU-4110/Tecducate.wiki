@@ -40,6 +40,9 @@ Connect with database to store user information and register users.
 > FR 18. Log In page- Create the Log-in page to prompt users to Log into their accounts. 
 
 * Maria 
-> .
+> FR2: Delete user profile
+> NFR2. Performance of retrieving data (faster loading time)
+> FR8. Reset Learning Progress
+
 * Abdullahi 
 > .
