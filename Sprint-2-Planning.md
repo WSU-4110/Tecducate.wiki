@@ -41,7 +41,9 @@ Connect with database to store user information and register users.
 
 * Maria 
 > FR2: Delete user profile
+
 > NFR2. Performance of retrieving data (faster loading time)
+
 > FR8. Reset Learning Progress
 
 * Abdullahi 
