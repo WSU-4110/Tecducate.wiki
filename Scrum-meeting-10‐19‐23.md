@@ -14,9 +14,6 @@ Abdullahi
 Maria
 > Fixed the stylesheet for the lesson page and updated the style. 
 
-Mohammad
-> Created profile page structure
-
 ## What will you do today?
 
 Geovanni
@@ -31,9 +28,6 @@ Abdullahi
 Maria
 > Begin making the web pages responsive for laptops, phones, and tablets. 
 
-Mohammad
-> Complete profile page.
-
 ## Are there any issues that you are facing?
 
 Geovanni
@@ -46,7 +40,4 @@ Abdullahi
 > No issues so far.
 
 Maria
-> No issues so far.
-
-Mohammad
 > No issues so far.
