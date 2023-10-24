@@ -2,27 +2,23 @@
 Connect with database to store user information and register users.
 
 ## User Stories
-1. "As an elderly new user, I want to be able to sign up to access website features."
-> * Create a signup page UI for users to sign up.
+1. "As a registered user, I want to measure my technological proficiency."
+> * Create realistic scoring system.
+> * Store quiz results into database.
+> * Output user proficiency score within profile
 
-> * Allow users to submit their information to our database.
+2. "As a registered user, I want to have control over whether or not my data will be stored."
+> * Allow users to delete their profile from our database.
+> * Allow users to reset their learning data from the database.
 
-2. "As a registered user, I want to take the quiz to assess my technological skills."
-> * Allow users to interact with a quiz UI.
-> * Retrieve questions from database to display to user.
-> * Store results to database
-> * Display results to user
-
-3. "As a registered user, I want to login and have my progress saved from my previous quizzes."
-> * Retrieve login information of the user from our database.
-> * Compile information into a visually understandable UI
-> * Store results to database
-> * Display results to user
+3. "As a registered user, I want to be able to update my information to ensure it is accurate to myself."
+> * Allow users to edit their account information.
+> * Update user information on database
 
 
 ## Tasks
 * Geovanni Tinoco 
-> NFR 5. Proficiency Scoring System - .
+> NFR 5. Proficiency Scoring System.
 
 > .
 
