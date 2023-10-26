@@ -20,7 +20,7 @@ Geovanni
 > Create the primary database tables and temporary sign-in connection.
 
 Susmita
-> Finish signup page template and style sheet
+> Finish the Log-in page format and start working on the style sheet. 
 
 Abdullahi
 > Debug the database connection issue and create more tables and connect with HTML. 
