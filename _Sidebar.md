@@ -16,3 +16,7 @@
 # Sprint 2
 
 ### [Sprint 2 Planning](https://github.com/WSU-4110/Tecducate/wiki/Sprint-2-Planning)
+
+### [Scrum Meeting 1](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-9%E2%80%9028%E2%80%9023)
+
+### [Scrum Meeting 2](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-10%E2%80%903%E2%80%9023)
