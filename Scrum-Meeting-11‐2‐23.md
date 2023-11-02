@@ -12,7 +12,7 @@ Abdullahi
 > Debug python files for sign up page.
 
 Maria
-> Fixed the stylesheet for the lesson page and updated the style. 
+> Tried to fix the code that was written to implement decorators for lessons page.
 
 Mohammad
 > Set up eclipse IDE and necessary programs.
@@ -29,10 +29,10 @@ Abdullahi
 > Pivot towards using Java for future database implementations.
 
 Maria
-> Begin making the web pages responsive for laptops, phones, and tablets. 
+> Continue working on that to make sure that it's actually working. 
 
 Mohammad
-> Add classes for profile and settings pages
+> Add classes for profile and settings pages.
 
 ## Are there any issues that you are facing?
 
@@ -46,7 +46,7 @@ Abdullahi
 > No issues so far.
 
 Maria
-> No issues so far.
+> Trouble implementing the decorator design pattern.
 
 Mohammad
 > No issues so far.
