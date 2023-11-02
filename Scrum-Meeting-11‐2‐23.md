@@ -3,10 +3,10 @@
 ## What did you do yesterday?
 
 Geovanni
-> brainstormed database prototype.
+> added classes for quiz elements as well as their corresponding functions.
 
 Susmita
-> Created The template for Log-in and Update profile page
+> Created The template for Log-in and Update profile page. 
 
 Abdullahi
 > Figured out the issue with the database and the format of database. 
@@ -20,7 +20,7 @@ Mohammad
 ## What will you do today?
 
 Geovanni
-> Create the primary database tables and temporary sign-in connection.
+> Expand quiz class functionalities and add more to the database
 
 Susmita
 > Finish signup page template and style sheet
