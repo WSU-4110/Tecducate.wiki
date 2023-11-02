@@ -6,16 +6,16 @@ Geovanni
 > added classes for quiz elements as well as their corresponding functions.
 
 Susmita
-> Created The template for Log-in and Update profile page. 
+> Set up eclipse IDE and necessary projects
 
 Abdullahi
-> Figured out the issue with the database and the format of database. 
+> Debug python files for sign up page.
 
 Maria
 > Fixed the stylesheet for the lesson page and updated the style. 
 
 Mohammad
-> Created profile page structure
+> Set up eclipse IDE and necessary programs.
 
 ## What will you do today?
 
@@ -23,16 +23,16 @@ Geovanni
 > Expand quiz class functionalities and add more to the database
 
 Susmita
-> Finish signup page template and style sheet
+> Connect to SQL to access database on website.
 
 Abdullahi
-> Debug the database connection issue and create more tables and connect with HTML. 
+> Pivot towards using Java for future database implementations.
 
 Maria
 > Begin making the web pages responsive for laptops, phones, and tablets. 
 
 Mohammad
-> Complete profile page.
+> Add classes for profile and settings pages
 
 ## Are there any issues that you are facing?
 
