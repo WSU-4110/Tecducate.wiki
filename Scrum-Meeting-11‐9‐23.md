@@ -3,7 +3,7 @@
 ## What did you do yesterday?
 
 Geovanni
-> brainstormed database prototype.
+> Implemented Signup to register users to our database
 
 Susmita
 > Created The template for Log-in and Update profile page
@@ -17,7 +17,7 @@ Maria
 ## What will you do today?
 
 Geovanni
-> Create the primary database tables and temporary sign-in connection.
+> Add result calculation and score display for quizzes.
 
 Susmita
 > Finish the Log-in page format and start working on the style sheet. 
