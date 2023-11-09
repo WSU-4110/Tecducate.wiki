@@ -1,3 +1,5 @@
+Total Meeting Time: 45mins
+
 ## Sprint Goal
 Connect with database to store user information and register users.
 
