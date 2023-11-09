@@ -6,13 +6,16 @@ Geovanni
 > Implemented Signup to register users to our database
 
 Susmita
-> Created The template for Log-in and Update profile page
+> Worked on troubleshooting servlet.
 
 Abdullahi
-> Figured out the issue with the database and the format of database. 
+> Incorporated Sign-up functionality. 
 
 Maria
-> Fixed the stylesheet for the lesson page and updated the style. 
+> Unable to work on project, troubleshooting
+
+Mohammad
+> Added finished profile page styles.
 
 ## What will you do today?
 
@@ -20,13 +23,16 @@ Geovanni
 > Add result calculation and score display for quizzes.
 
 Susmita
-> Finish the Log-in page format and start working on the style sheet. 
+> Fix database connectivity.
 
 Abdullahi
-> Debug the database connection issue and create more tables and connect with HTML. 
+> Program Lesson class and functionalities
 
 Maria
-> Begin making the web pages responsive for laptops, phones, and tablets. 
+> Delete Profile Functionality.
+
+Mohammad
+> Connect Database to profile page.
 
 ## Are there any issues that you are facing?
 
@@ -34,7 +40,7 @@ Geovanni
 > No issues so far.
 
 Susmita
-> No issues so far.
+> Unable to execute database
 
 Abdullahi
 > No issues so far.
