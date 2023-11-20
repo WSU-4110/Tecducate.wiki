@@ -21,8 +21,11 @@ Allow users to interact with tailored webpages based on their preference and ski
 ## Tasks
 * Geovanni Tinoco 
 > FR20. Course Recommendation
+
 > FR21. Scoring System.
+
 > FR22. Difficulty Adjustments.
+
 > FR23. Leaderboard Table
 
 * Mohammad
