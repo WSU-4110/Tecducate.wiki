@@ -20,7 +20,7 @@ Allow users to interact with tailored webpages based on their preference and ski
 
 ## Tasks
 * Geovanni Tinoco 
-> FR20. Course Recommendation
+> FR20. Course Preference Selection
 
 > FR21. Scoring System.
 
