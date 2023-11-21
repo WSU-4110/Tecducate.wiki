@@ -26,3 +26,7 @@
 ### [Scrum Meeting 4](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-11%E2%80%909%E2%80%9023)
 
 ### [Sprint 2 retrospective](https://github.com/WSU-4110/Tecducate/wiki/Sprint-2-Retrospective)
+
+# Sprint 3
+
+### [Sprint 3 Planning](https://github.com/WSU-4110/Tecducate/wiki/Sprint-3-Planning-11%E2%80%9016%E2%80%9023)
