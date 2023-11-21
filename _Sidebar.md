@@ -1,4 +1,4 @@
-# [Home Page](https://github.com/WSU-4110/Tecducate/wiki)
+# [Tecducate Wiki](https://github.com/WSU-4110/Tecducate/wiki)
 
 # Sprint 1
 ### [Sprint 1 Planning](https://github.com/WSU-4110/Tecducate/wiki/Sprint-1-Planning-9%E2%80%9022%E2%80%902023)
