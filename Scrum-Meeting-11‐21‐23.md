@@ -5,45 +5,30 @@
 Geovanni
 > Implemented user lesson preference, quiz results, levelup functionalities
 
-Susmita
-> Worked on troubleshooting servlet.
-
 Abdullahi
-> Incorporated Sign-up functionality. 
-
-Maria
-> Unable to work on project, troubleshooting
+> Created adding, updating, and setting lessons.
 
 Mohammad
-> Added finished profile page styles.
+> Performed Unit Testing
 
 ## What will you do today?
 
 Geovanni
-> Troubleshoot levelup function and add more data entries into our sql database.
-
-Susmita
-> Fix database connectivity.
+> Troubleshoot levelup function and add more data entries into our SQL database.
 
 Abdullahi
-> Program Lesson class and functionalities
-
-Maria
-> Delete Profile Functionality.
+> Unit Testing and Non-functional requirements
 
 Mohammad
-> Connect Database to profile page.
+> Work on delete profile from settings.
 
 ## Are there any issues that you are facing?
 
 Geovanni
 > No issues so far.
 
-Susmita
-> Unable to execute database
-
 Abdullahi
 > No issues so far.
 
-Maria
+Mohammad
 > No issues so far.
