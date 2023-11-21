@@ -3,7 +3,7 @@
 ## What did you do yesterday?
 
 Geovanni
-> Implemented the profile lesson preference, quiz results, and levelup functionalities
+> Implemented user lesson preference, quiz results, levelup functionalities
 
 Susmita
 > Worked on troubleshooting servlet.
@@ -20,7 +20,7 @@ Mohammad
 ## What will you do today?
 
 Geovanni
-> troubleshoot levelup function and add more values to our quiz datasets.
+> Troubleshoot levelup function and add more data entries into our sql database.
 
 Susmita
 > Fix database connectivity.
