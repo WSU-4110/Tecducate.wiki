@@ -30,3 +30,5 @@
 # Sprint 3
 
 ### [Sprint 3 Planning](https://github.com/WSU-4110/Tecducate/wiki/Sprint-3-Planning-11%E2%80%9016%E2%80%9023)
+
+### [Scrum Meeting 1](https://github.com/WSU-4110/Tecducate/wiki/Scrum-Meeting-11‐21‐23
