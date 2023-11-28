@@ -1,5 +1,7 @@
 # Meeting Details
 
+### Meeting Time: 15 mins
+
 ## What did you do yesterday?
 
 Geovanni
