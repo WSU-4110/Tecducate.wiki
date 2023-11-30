@@ -38,7 +38,12 @@ Allow users to interact with tailored webpages based on their preference and ski
 *UPDATED
 * Susmita
 
-> Pending 
+> Bug: Update Page is not working
+
+> Bug: Update Profile.
+
+> Bug: profile page not showing user data
+
 
 * Maria 
 > FR2: Delete user profile
