@@ -11,6 +11,9 @@ Abdullahi
 Mohammad
 > Performed Unit Testing
 
+Susmita
+> fixed the profile and update page so that both displayed user information
+
 ## What will you do today?
 
 Geovanni
@@ -22,6 +25,9 @@ Abdullahi
 Mohammad
 > Work on delete profile from settings.
 
+Susmita
+> work on fixing the password mismatch issue on the update page
+
 ## Are there any issues that you are facing?
 
 Geovanni
@@ -32,3 +38,6 @@ Abdullahi
 
 Mohammad
 > No issues so far.
+
+Susmita
+> No issue so far.
