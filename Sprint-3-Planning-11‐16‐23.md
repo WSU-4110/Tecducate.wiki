@@ -35,7 +35,7 @@ Allow users to interact with tailored webpages based on their preference and ski
 
 > FR15. Progression Sharing
 
-*UPDATED
+
 * Susmita
 
 > Bug: Update Page is not working
