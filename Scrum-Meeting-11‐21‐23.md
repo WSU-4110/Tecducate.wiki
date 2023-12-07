@@ -1,6 +1,6 @@
 # Meeting Details
 
-### Meeting Time: 15 mins
+Time: 15 Minutes<hr>
 
 ## What did you do yesterday?
 
