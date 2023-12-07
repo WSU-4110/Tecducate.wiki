@@ -1,3 +1,5 @@
+Time: 15 Minutes<hr>
+
 After concluding our first sprint, the team has decided on these things to consider moving forward:
 
 We've agreed that our team is doing an excellent job communicating with one another.
