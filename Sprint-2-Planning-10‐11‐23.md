@@ -1,4 +1,4 @@
-Total Meeting Time: 45mins
+Total Meeting Time: 45 Minutes<hr>
 
 ## Sprint Goal
 Connect with database to store user information and register users.
