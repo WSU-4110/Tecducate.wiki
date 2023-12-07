@@ -1,3 +1,5 @@
+Time: 15 Minutes<hr>
+
 What went well?
 1. Team managed to setup both eclipse and MySQL server.
 2. Team successfully connected with database.
