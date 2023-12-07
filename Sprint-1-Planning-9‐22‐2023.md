@@ -1,3 +1,5 @@
+Time: 45 Minutes<hr>
+
 ## Sprint Goal
 Ensure users are able to register for our website to gain access to their profile and participate in quizzes.
 
