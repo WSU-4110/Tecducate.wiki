@@ -4,18 +4,19 @@ Total Meeting Time: 45mins
 Allow users to interact with tailored webpages based on their preference and skill level.
 
 ## User Stories
-1. "As a registered user, I want to measure my technological proficiency."
-> * Create realistic scoring system.
-> * Store quiz results into database.
-> * Output user proficiency score within profile.
+1. "As a registered user, See and feel progression within the website."
+> * Provide a tailored quiz experience based on skill level.
+> * Increase user level upon success.
+> * See other user progress on profile.
 
-2. "As a registered user, I want to have control over whether or not my data will be stored."
-> * Allow users to delete their profile from our database.
-> * Allow users to reset their learning data from the database.
+2. "As a registered user, I want more access to different lessons"
+> * Allow users to see lessons based on their preference
+> * Provide access to the entire lesson library.
 
-3. "As a registered user, I want to be able to update my information to ensure it is accurate to myself."
-> * Allow users to edit their account information.
-> * Update user information on database
+3. "As a registered user, I dont want to have to wait for information to load"
+> * Store lesson data on server.
+> * Dynamically print lesson data based on user selection
+> * Allow database to update outdated information.
 
 
 ## Tasks
